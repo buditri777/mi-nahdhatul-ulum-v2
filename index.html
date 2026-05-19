@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="MI Nahdlatul Ulama Sragen - Madrasah Ibtidaiyah berkualitas dengan pendidikan Islami terintegrasi">
+<title>MI Nahdlatul Ulama Sragen</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+<!-- ============ HEADER (Material Toolbar) ============ -->
+<header class="q-header" id="header">
+  <div class="q-toolbar">
+    <button class="q-btn-toggle" id="drawerToggle" aria-label="Menu">
+      <i class="material-icons">menu</i>
+    </button>
+    <div class="q-brand">
+      <div class="q-brand-icon">
+        <i class="material-icons">mosque</i>
+      </div>
+      <div class="q-brand-text">
+        <div class="q-brand-name">MI Nahdlatul Ulama</div>
+        <div class="q-brand-sub">Sragen</div>
+      </div>
+    </div>
+    <nav class="q-tabs" id="tabs">
+      <a href="#home" class="q-tab active">Beranda</a>
+      <a href="#about" class="q-tab">Tentang</a>
+      <a href="#services" class="q-tab">Program</a>
+      <a href="#gallery" class="q-tab">Galeri</a>
+      <a href="#team" class="q-tab">Pengajar</a>
+      <a href="#contact" class="q-tab">Kontak</a>
+    </nav>
+    <a href="#contact" class="q-btn-cta">
+      <i class="material-icons">phone</i>
+      <span>Hubungi Kami</span>
+    </a>
+  </div>
+</header>
+
+<!-- ============ DRAWER (Mobile) ============ -->
+<aside class="q-drawer" id="drawer">
+  <div class="q-drawer-header">
+    <div class="q-brand-icon">
+      <i class="material-icons">mosque</i>
+    </div>
+    <div class="q-brand-text">
+      <div class="q-brand-name">MI Nahdlatul Ulama</div>
+      <div class="q-brand-sub">Sragen</div>
+    </div>
+  </div>
+  <nav class="q-drawer-nav">
+    <a href="#home" class="q-drawer-link"><i class="material-icons">home</i> Beranda</a>
+    <a href="#about" class="q-drawer-link"><i class="material-icons">info</i> Tentang</a>
+    <a href="#services" class="q-drawer-link"><i class="material-icons">school</i> Program</a>
+    <a href="#gallery" class="q-drawer-link"><i class="material-icons">photo_library</i> Galeri</a>
+    <a href="#team" class="q-drawer-link"><i class="material-icons">groups</i> Pengajar</a>
+    <a href="#contact" class="q-drawer-link"><i class="material-icons">call</i> Kontak</a>
+  </nav>
+</aside>
+<div class="q-drawer-overlay" id="drawerOverlay"></div>
+
+<!-- ============ HERO BANNER ============ -->
+<section class="q-banner" id="home">
+  <div class="q-banner-particles">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+  <div class="q-container">
+    <div class="q-banner-grid">
+      <div class="q-banner-content">
+        <div class="q-chip">
+          <i class="material-icons">verified</i>
+          <span>Akreditasi A · Madrasah Unggulan</span>
+        </div>
+        <h1 class="q-banner-title">
+          Selamat Datang di<br>
+          <span class="q-text-gradient">MI Nahdlatul Ulama</span>
+        </h1>
+        <p class="q-banner-desc">
+          Madrasah Ibtidaiyah berbasis Ahlussunnah Wal Jamaah yang mengintegrasikan
+          pendidikan agama Islam dengan kurikulum nasional untuk membentuk generasi
+          Qurani, cerdas, dan berakhlak mulia.
+        </p>
+        <div class="q-banner-actions">
+          <a href="#contact" class="q-btn q-btn-primary">
+            <i class="material-icons">how_to_reg</i>
+            <span>Daftar Sekarang</span>
+          </a>
+          <a href="#about" class="q-btn q-btn-outline">
+            <i class="material-icons">play_circle</i>
+            <span>Pelajari Lebih</span>
+          </a>
+        </div>
+      </div>
+      <div class="q-banner-visual">
+        <div class="q-floating-card q-fc-1">
+          <i class="material-icons">menu_book</i>
+          <div>
+            <div class="q-fc-num">500+</div>
+            <div class="q-fc-label">Siswa Aktif</div>
+          </div>
+        </div>
+        <div class="q-floating-card q-fc-2">
+          <i class="material-icons">workspace_premium</i>
+          <div>
+            <div class="q-fc-num">25+</div>
+            <div class="q-fc-label">Pengajar</div>
+          </div>
+        </div>
+        <div class="q-floating-card q-fc-3">
+          <i class="material-icons">emoji_events</i>
+          <div>
+            <div class="q-fc-num">50+</div>
+            <div class="q-fc-label">Prestasi</div>
+          </div>
+        </div>
+        <div class="q-banner-mosque">
+          <i class="material-icons">mosque</i>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="q-banner-curve">
+    <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+      <path d="M0,0 C480,100 960,100 1440,0 L1440,100 L0,100 Z" fill="#fafafa"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ============ STATS BAR ============ -->
+<section class="q-stats">
+  <div class="q-container">
+    <div class="q-stats-grid">
+      <div class="q-stat-item">
+        <i class="material-icons">history_edu</i>
+        <div class="q-stat-num" data-count="15">0</div>
+        <div class="q-stat-label">Tahun Pengalaman</div>
+      </div>
+      <div class="q-stat-item">
+        <i class="material-icons">groups</i>
+        <div class="q-stat-num" data-count="500">0</div>
+        <div class="q-stat-label">Siswa Aktif</div>
+      </div>
+      <div class="q-stat-item">
+        <i class="material-icons">school</i>
+        <div class="q-stat-num" data-count="25">0</div>
+        <div class="q-stat-label">Tenaga Pendidik</div>
+      </div>
+      <div class="q-stat-item">
+        <i class="material-icons">military_tech</i>
+        <div class="q-stat-num" data-count="100">0</div>
+        <div class="q-stat-label">Persen Kelulusan</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="q-section" id="about">
+  <div class="q-container">
+    <div class="q-section-header">
+      <div class="q-section-tag">TENTANG KAMI</div>
+      <h2 class="q-section-title">Madrasah Berkualitas, Lulusan Berakhlak</h2>
+      <div class="q-section-divider"></div>
+    </div>
+    <div class="q-about-grid">
+      <div class="q-about-image">
+        <div class="q-about-img-main">
+          <i class="material-icons">school</i>
+        </div>
+        <div class="q-about-img-badge">
+          <div class="q-badge-num">15+</div>
+          <div class="q-badge-text">Tahun Berkarya</div>
+        </div>
+      </div>
+      <div class="q-about-text">
+        <h3>Pendidikan Islam Modern dan Terintegrasi</h3>
+        <p>
+          MI Nahdlatul Ulama Sragen adalah lembaga pendidikan dasar Islam yang berdiri
+          dengan komitmen mencerdaskan kehidupan bangsa melalui pendidikan yang
+          berlandaskan nilai-nilai Ahlussunnah Wal Jamaah.
+        </p>
+        <p>
+          Kami menggabungkan kurikulum nasional dengan pendidikan agama yang kuat,
+          mempersiapkan siswa menjadi generasi Qurani yang cerdas, berakhlak mulia,
+          dan siap menghadapi tantangan zaman.
+        </p>
+        <div class="q-about-features">
+          <div class="q-feature-item">
+            <i class="material-icons">check_circle</i>
+            <div>
+              <h4>Kurikulum Terintegrasi</h4>
+              <p>Memadukan pendidikan agama dan kurikulum nasional</p>
+            </div>
+          </div>
+          <div class="q-feature-item">
+            <i class="material-icons">check_circle</i>
+            <div>
+              <h4>Tenaga Pendidik Berkualitas</h4>
+              <p>Guru profesional dengan latar belakang pesantren dan akademik</p>
+            </div>
+          </div>
+          <div class="q-feature-item">
+            <i class="material-icons">check_circle</i>
+            <div>
+              <h4>Lingkungan Islami</h4>
+              <p>Atmosfer belajar yang religius, bersih, dan mendukung perkembangan</p>
+            </div>
+          </div>
+          <div class="q-feature-item">
+            <i class="material-icons">check_circle</i>
+            <div>
+              <h4>Fasilitas Lengkap</h4>
+              <p>Ruang kelas modern, perpustakaan, lab komputer, musholla, dan lapangan</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISI MISI ============ -->
+<section class="q-section q-section-dark">
+  <div class="q-container">
+    <div class="q-section-header q-section-header-light">
+      <div class="q-section-tag">VISI &amp; MISI</div>
+      <h2 class="q-section-title">Tujuan Mulia Kami</h2>
+      <div class="q-section-divider"></div>
+    </div>
+    <div class="q-vm-grid">
+      <div class="q-vm-card">
+        <div class="q-vm-icon">
+          <i class="material-icons">visibility</i>
+        </div>
+        <h3>Visi</h3>
+        <p>
+          Menjadi madrasah ibtidaiyah unggulan yang menghasilkan lulusan berakhlakul karimah,
+          cerdas, terampil, dan berwawasan lingkungan berdasarkan nilai-nilai Ahlussunnah Wal Jamaah.
+        </p>
+      </div>
+      <div class="q-vm-card">
+        <div class="q-vm-icon">
+          <i class="material-icons">flag</i>
+        </div>
+        <h3>Misi</h3>
+        <ul class="q-vm-list">
+          <li><i class="material-icons">arrow_right</i> Menyelenggarakan pendidikan yang berkualitas dan Islami</li>
+          <li><i class="material-icons">arrow_right</i> Membentuk karakter siswa yang berakhlak mulia</li>
+          <li><i class="material-icons">arrow_right</i> Mengembangkan potensi akademik dan non-akademik</li>
+          <li><i class="material-icons">arrow_right</i> Membangun lingkungan belajar yang kondusif</li>
+          <li><i class="material-icons">arrow_right</i> Menjalin kerjasama dengan orang tua dan masyarakat</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES / PROGRAM ============ -->
+<section class="q-section" id="services">
+  <div class="q-container">
+    <div class="q-section-header">
+      <div class="q-section-tag">PROGRAM UNGGULAN</div>
+      <h2 class="q-section-title">Layanan Pendidikan Kami</h2>
+      <div class="q-section-divider"></div>
+      <p class="q-section-desc">Program-program unggulan yang dirancang untuk mengembangkan potensi siswa secara holistik</p>
+    </div>
+    <div class="q-services-grid">
+      <div class="q-service-card">
+        <div class="q-service-icon q-bg-1"><i class="material-icons">menu_book</i></div>
+        <h3>Tahfidz Al-Qur'an</h3>
+        <p>Program menghafal Al-Qur'an dengan metode Ummi dan bimbingan ustadz/ustadzah berpengalaman. Target minimal 2 juz.</p>
+        <a href="#contact" class="q-link">Selengkapnya <i class="material-icons">arrow_forward</i></a>
+      </div>
+      <div class="q-service-card">
+        <div class="q-service-icon q-bg-2"><i class="material-icons">mosque</i></div>
+        <h3>Pendidikan Agama Islam</h3>
+        <p>Pembelajaran Aqidah, Akhlak, Fiqih, Al-Qur'an Hadits, dan Sejarah Kebudayaan Islam sesuai kurikulum Kemenag.</p>
+        <a href="#contact" class="q-link">Selengkapnya <i class="material-icons">arrow_forward</i></a>
+      </div>
+      <div class="q-service-card">
+        <div class="q-service-icon q-bg-3"><i class="material-icons">science</i></div>
+        <h3>Kurikulum Nasional</h3>
+        <p>Mata pelajaran umum (Matematika, IPA, IPS, Bahasa Indonesia, Bahasa Inggris) sesuai standar Kemendikbud.</p>
+        <a href="#contact" class="q-link">Selengkapnya <i class="material-icons">arrow_forward</i></a>
+      </div>
+      <div class="q-service-card">
+        <div class="q-service-icon q-bg-4"><i class="material-icons">music_note</i></div>
+        <h3>Ekstrakurikuler</h3>
+        <p>Pramuka, Hadroh, Kaligrafi, Olahraga (Futsal, Badminton), Seni Baca Al-Qur'an, dan English Club.</p>
+        <a href="#contact" class="q-link">Selengkapnya <i class="material-icons">arrow_forward</i></a>
+      </div>
+      <div class="q-service-card">
+        <div class="q-service-icon q-bg-5"><i class="material-icons">computer</i></div>
+        <h3>Literasi Digital</h3>
+        <p>Pengenalan teknologi informasi dan pembelajaran berbasis digital untuk persiapan era 4.0.</p>
+        <a href="#contact" class="q-link">Selengkapnya <i class="material-icons">arrow_forward</i></a>
+      </div>
+      <div class="q-service-card">
+        <div class="q-service-icon q-bg-6"><i class="material-icons">favorite</i></div>
+        <h3>Pendidikan Karakter</h3>
+        <p>Pembiasaan akhlak mulia melalui kegiatan harian: sholat berjamaah, infaq, dan kegiatan sosial.</p>
+        <a href="#contact" class="q-link">Selengkapnya <i class="material-icons">arrow_forward</i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="q-section q-section-alt" id="gallery">
+  <div class="q-container">
+    <div class="q-section-header">
+      <div class="q-section-tag">FASILITAS</div>
+      <h2 class="q-section-title">Sarana &amp; Prasarana</h2>
+      <div class="q-section-divider"></div>
+      <p class="q-section-desc">Fasilitas modern yang mendukung kegiatan belajar mengajar yang optimal</p>
+    </div>
+    <div class="q-gallery-grid">
+      <div class="q-gallery-card q-gc-1">
+        <div class="q-gc-overlay">
+          <i class="material-icons">class</i>
+          <h4>Ruang Kelas</h4>
+          <p>18 ruang kelas ber-AC dengan kapasitas 25-30 siswa</p>
+        </div>
+      </div>
+      <div class="q-gallery-card q-gc-2">
+        <div class="q-gc-overlay">
+          <i class="material-icons">local_library</i>
+          <h4>Perpustakaan</h4>
+          <p>Koleksi 2000+ buku pelajaran dan bacaan Islami</p>
+        </div>
+      </div>
+      <div class="q-gallery-card q-gc-3">
+        <div class="q-gc-overlay">
+          <i class="material-icons">computer</i>
+          <h4>Lab Komputer</h4>
+          <p>30 unit komputer untuk pembelajaran TIK</p>
+        </div>
+      </div>
+      <div class="q-gallery-card q-gc-4">
+        <div class="q-gc-overlay">
+          <i class="material-icons">mosque</i>
+          <h4>Musholla</h4>
+          <p>Tempat ibadah berkapasitas 200 jamaah</p>
+        </div>
+      </div>
+      <div class="q-gallery-card q-gc-5">
+        <div class="q-gc-overlay">
+          <i class="material-icons">sports_soccer</i>
+          <h4>Lapangan Olahraga</h4>
+          <p>Lapangan futsal dan basket outdoor</p>
+        </div>
+      </div>
+      <div class="q-gallery-card q-gc-6">
+        <div class="q-gc-overlay">
+          <i class="material-icons">restaurant</i>
+          <h4>Kantin Sehat</h4>
+          <p>Makanan bergizi dan halal terkontrol</p>
+        </div>
+      </div>
+      <div class="q-gallery-card q-gc-7">
+        <div class="q-gc-overlay">
+          <i class="material-icons">directions_bus</i>
+          <h4>Antar Jemput</h4>
+          <p>Layanan transportasi siswa terpercaya</p>
+        </div>
+      </div>
+      <div class="q-gallery-card q-gc-8">
+        <div class="q-gc-overlay">
+          <i class="material-icons">local_hospital</i>
+          <h4>UKS</h4>
+          <p>Unit Kesehatan dengan tenaga medis</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEAM ============ -->
+<section class="q-section" id="team">
+  <div class="q-container">
+    <div class="q-section-header">
+      <div class="q-section-tag">TIM PENGAJAR</div>
+      <h2 class="q-section-title">Tenaga Pendidik Profesional</h2>
+      <div class="q-section-divider"></div>
+      <p class="q-section-desc">Guru berpengalaman dengan dedikasi tinggi untuk masa depan siswa</p>
+    </div>
+    <div class="q-team-grid">
+      <div class="q-team-card">
+        <div class="q-team-avatar"><i class="material-icons">person</i></div>
+        <div class="q-team-info">
+          <h4>Drs. H. Ahmad Fauzi, M.Pd.I</h4>
+          <p class="q-team-role">Kepala Madrasah</p>
+          <p class="q-team-desc">25+ tahun pengalaman, lulusan UIN Sunan Kalijaga</p>
+          <div class="q-team-social">
+            <a href="#"><i class="material-icons">email</i></a>
+            <a href="#"><i class="material-icons">call</i></a>
+          </div>
+        </div>
+      </div>
+      <div class="q-team-card">
+        <div class="q-team-avatar"><i class="material-icons">person</i></div>
+        <div class="q-team-info">
+          <h4>Hj. Siti Aisyah, S.Pd.I</h4>
+          <p class="q-team-role">Wakil Kepala Bidang Akademik</p>
+          <p class="q-team-desc">Hafidzah Al-Qur'an 30 juz, pengajar tahfidz utama</p>
+          <div class="q-team-social">
+            <a href="#"><i class="material-icons">email</i></a>
+            <a href="#"><i class="material-icons">call</i></a>
+          </div>
+        </div>
+      </div>
+      <div class="q-team-card">
+        <div class="q-team-avatar"><i class="material-icons">person</i></div>
+        <div class="q-team-info">
+          <h4>Muhammad Yusuf, S.Pd</h4>
+          <p class="q-team-role">Koordinator Kurikulum</p>
+          <p class="q-team-desc">Spesialis kurikulum nasional, alumni UNS Surakarta</p>
+          <div class="q-team-social">
+            <a href="#"><i class="material-icons">email</i></a>
+            <a href="#"><i class="material-icons">call</i></a>
+          </div>
+        </div>
+      </div>
+      <div class="q-team-card">
+        <div class="q-team-avatar"><i class="material-icons">person</i></div>
+        <div class="q-team-info">
+          <h4>Fatimah Az-Zahra, S.Pd</h4>
+          <p class="q-team-role">Koordinator Kesiswaan</p>
+          <p class="q-team-desc">Pembina ekstrakurikuler dan kompetisi siswa</p>
+          <div class="q-team-social">
+            <a href="#"><i class="material-icons">email</i></a>
+            <a href="#"><i class="material-icons">call</i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIAL ============ -->
+<section class="q-section q-section-alt">
+  <div class="q-container">
+    <div class="q-section-header">
+      <div class="q-section-tag">TESTIMONI</div>
+      <h2 class="q-section-title">Apa Kata Mereka</h2>
+      <div class="q-section-divider"></div>
+    </div>
+    <div class="q-testi-grid">
+      <div class="q-testi-card">
+        <i class="material-icons q-testi-quote">format_quote</i>
+        <p>"Anak saya jadi lebih mandiri, hafalan Qur'annya bertambah, dan akhlaknya semakin baik setelah belajar di MI NU Sragen. Terima kasih ustadz/ustadzah!"</p>
+        <div class="q-testi-author">
+          <div class="q-testi-avatar"><i class="material-icons">person</i></div>
+          <div>
+            <h5>Ibu Maryam</h5>
+            <span>Wali Murid Kelas 4</span>
+          </div>
+        </div>
+      </div>
+      <div class="q-testi-card">
+        <i class="material-icons q-testi-quote">format_quote</i>
+        <p>"Lingkungan belajar yang Islami dan modern. Anak-anak kami dapat ilmu agama yang kuat plus mata pelajaran umum yang lengkap."</p>
+        <div class="q-testi-author">
+          <div class="q-testi-avatar"><i class="material-icons">person</i></div>
+          <div>
+            <h5>Bapak Hasan</h5>
+            <span>Wali Murid Kelas 6</span>
+          </div>
+        </div>
+      </div>
+      <div class="q-testi-card">
+        <i class="material-icons q-testi-quote">format_quote</i>
+        <p>"Guru-gurunya ramah, fasilitasnya lengkap, dan biayanya terjangkau. Pilihan terbaik untuk pendidikan dasar Islam di Sragen."</p>
+        <div class="q-testi-author">
+          <div class="q-testi-avatar"><i class="material-icons">person</i></div>
+          <div>
+            <h5>Ibu Khadijah</h5>
+            <span>Wali Murid Kelas 2</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA / PPDB ============ -->
+<section class="q-cta">
+  <div class="q-container">
+    <div class="q-cta-content">
+      <div class="q-cta-text">
+        <div class="q-chip q-chip-light">
+          <i class="material-icons">campaign</i>
+          <span>PPDB 2026/2027 Dibuka!</span>
+        </div>
+        <h2>Daftarkan Putra-Putri Anda<br>untuk Masa Depan Gemilang</h2>
+        <p>Periode pendaftaran: 1 Juni - 31 Juli 2026 · Kuota terbatas 120 siswa</p>
+        <div class="q-cta-actions">
+          <a href="tel:0877799111" class="q-btn q-btn-light">
+            <i class="material-icons">call</i>
+            <span>0877-799-111</span>
+          </a>
+          <a href="#contact" class="q-btn q-btn-outline-light">
+            <i class="material-icons">info</i>
+            <span>Info Selengkapnya</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="q-section" id="contact">
+  <div class="q-container">
+    <div class="q-section-header">
+      <div class="q-section-tag">KONTAK</div>
+      <h2 class="q-section-title">Hubungi Kami</h2>
+      <div class="q-section-divider"></div>
+      <p class="q-section-desc">Kami siap membantu menjawab pertanyaan Anda</p>
+    </div>
+    <div class="q-contact-grid">
+      <div class="q-contact-info">
+        <div class="q-contact-card">
+          <div class="q-contact-icon"><i class="material-icons">place</i></div>
+          <div>
+            <h4>Alamat</h4>
+            <p>Sragen, Jawa Tengah<br>Indonesia</p>
+          </div>
+        </div>
+        <div class="q-contact-card">
+          <div class="q-contact-icon"><i class="material-icons">call</i></div>
+          <div>
+            <h4>Telepon</h4>
+            <p><a href="tel:0877799111">0877-799-111</a></p>
+          </div>
+        </div>
+        <div class="q-contact-card">
+          <div class="q-contact-icon"><i class="material-icons">mail</i></div>
+          <div>
+            <h4>Email</h4>
+            <p><a href="mailto:nahdhatul@nahdhatul.com">nahdhatul@nahdhatul.com</a></p>
+          </div>
+        </div>
+        <div class="q-contact-card">
+          <div class="q-contact-icon"><i class="material-icons">schedule</i></div>
+          <div>
+            <h4>Jam Operasional</h4>
+            <p>Senin - Jumat: 07.00 - 15.00 WIB<br>Sabtu: 07.00 - 12.00 WIB</p>
+          </div>
+        </div>
+      </div>
+      <form class="q-contact-form" id="contactForm">
+        <h3>Kirim Pesan Kepada Kami</h3>
+        <div class="q-input-group">
+          <i class="material-icons">person</i>
+          <input type="text" name="name" placeholder="Nama Lengkap" required>
+        </div>
+        <div class="q-input-group">
+          <i class="material-icons">mail</i>
+          <input type="email" name="email" placeholder="Email" required>
+        </div>
+        <div class="q-input-group">
+          <i class="material-icons">call</i>
+          <input type="tel" name="phone" placeholder="Nomor Telepon" required>
+        </div>
+        <div class="q-input-group">
+          <i class="material-icons">subject</i>
+          <input type="text" name="subject" placeholder="Subjek" required>
+        </div>
+        <div class="q-input-group q-input-textarea">
+          <i class="material-icons">message</i>
+          <textarea name="message" placeholder="Pesan Anda" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="q-btn q-btn-primary q-btn-full">
+          <i class="material-icons">send</i>
+          <span>Kirim Pesan</span>
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="q-footer">
+  <div class="q-container">
+    <div class="q-footer-grid">
+      <div class="q-footer-col">
+        <div class="q-brand q-brand-footer">
+          <div class="q-brand-icon"><i class="material-icons">mosque</i></div>
+          <div class="q-brand-text">
+            <div class="q-brand-name">MI Nahdlatul Ulama</div>
+            <div class="q-brand-sub">Sragen</div>
+          </div>
+        </div>
+        <p>Madrasah Ibtidaiyah berkualitas dengan pendidikan Islami terintegrasi untuk generasi masa depan.</p>
+        <div class="q-footer-social">
+          <a href="#" aria-label="Facebook"><i class="material-icons">facebook</i></a>
+          <a href="#" aria-label="Instagram"><i class="material-icons">photo_camera</i></a>
+          <a href="#" aria-label="YouTube"><i class="material-icons">play_circle</i></a>
+          <a href="#" aria-label="WhatsApp"><i class="material-icons">chat</i></a>
+        </div>
+      </div>
+      <div class="q-footer-col">
+        <h4>Tautan Cepat</h4>
+        <ul>
+          <li><a href="#home"><i class="material-icons">arrow_right</i>Beranda</a></li>
+          <li><a href="#about"><i class="material-icons">arrow_right</i>Tentang Kami</a></li>
+          <li><a href="#services"><i class="material-icons">arrow_right</i>Program</a></li>
+          <li><a href="#gallery"><i class="material-icons">arrow_right</i>Fasilitas</a></li>
+          <li><a href="#contact"><i class="material-icons">arrow_right</i>Kontak</a></li>
+        </ul>
+      </div>
+      <div class="q-footer-col">
+        <h4>Program</h4>
+        <ul>
+          <li><a href="#services"><i class="material-icons">arrow_right</i>Tahfidz Al-Qur'an</a></li>
+          <li><a href="#services"><i class="material-icons">arrow_right</i>Pendidikan Agama</a></li>
+          <li><a href="#services"><i class="material-icons">arrow_right</i>Kurikulum Nasional</a></li>
+          <li><a href="#services"><i class="material-icons">arrow_right</i>Ekstrakurikuler</a></li>
+          <li><a href="#services"><i class="material-icons">arrow_right</i>Literasi Digital</a></li>
+        </ul>
+      </div>
+      <div class="q-footer-col">
+        <h4>Hubungi Kami</h4>
+        <ul class="q-footer-contact">
+          <li><i class="material-icons">place</i>Sragen, Jawa Tengah</li>
+          <li><i class="material-icons">call</i><a href="tel:0877799111">0877-799-111</a></li>
+          <li><i class="material-icons">mail</i><a href="mailto:nahdhatul@nahdhatul.com">nahdhatul@nahdhatul.com</a></li>
+          <li><i class="material-icons">schedule</i>Senin-Sabtu, 07.00-15.00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="q-footer-bottom">
+      <p>&copy; 2026 MI Nahdlatul Ulama Sragen. Semua hak dilindungi.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- FAB -->
+<a href="https://wa.me/62877799111" class="q-fab" aria-label="WhatsApp">
+  <i class="material-icons">chat</i>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
